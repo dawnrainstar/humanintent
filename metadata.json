@@ -1,0 +1,7 @@
+{
+  "name": "Algorithmic Intuition",
+  "description": "An anticipatory mobile interface that predicts human intent using micro-gestures, biometric signals, and on-device neural models to create a seamless invisible UI.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
